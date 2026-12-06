@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Job Apply MCP
 
 > **An MCP-powered job search and application automation tool built with Python, Playwright, and SQLite.**
@@ -1020,5 +1020,3 @@ Please test changes carefully before submitting a pull request.
 
 **Built with Python, Playwright, SQLite and Model Context Protocol (MCP).**
 =======
-# Job-Apply-Naukri
->>>>>>> 5c5f57f137bcd300b18b6fd92056b04aa99f80f7
